@@ -1,7 +1,7 @@
 // ===== BOOKED DATES DATA =====
 // Format: carName -> array of booked dates (YYYY-MM-DD)
 const bookedDates = {
-  'Calya Merah': ['2026-06-02', '2026-06-05', '2026-06-06', '2026-06-10', '2026-06-15', '2026-06-16'],
+  'Calya Merah': ['2026-06-02', '2026-06-05', '2026-06-06', '2026-06-10', '2026-06-24', '2026-06-25'],
   'Calya Silver': ['2026-06-03', '2026-06-04', '2026-06-07', '2026-06-12', '2026-06-13', '2026-06-22', '2026-06-23']
 };
 
@@ -417,7 +417,7 @@ function handleSubmit(e) {
   const pesan = encodeURIComponent(lines.join('\n'));
 
   // Buka WhatsApp dengan pesan
-  window.open(`https://wa.me/6285870232554?text=${pesan}`, '_blank');
+  window.open(`https://wa.me/6285842522784?text=${pesan}`, '_blank');
 }
 
 // Helper function to format tanggal
